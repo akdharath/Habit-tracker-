@@ -1,0 +1,6 @@
+{
+  "name": "Lumina",
+  "description": "A clean, modern Glassmorphism Habit Tracker with animated mesh gradients, interactive progress charts, streak tracking, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

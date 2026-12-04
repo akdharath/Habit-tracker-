@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Lumina</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_insights">Insights</string>
+
+    <!-- Theme Studio -->
+    <string name="cd_open_theme_studio">Open theme changer</string>
+    <string name="theme_studio_title">Theme Studio</string>
+    <string name="theme_studio_subtitle">Choose your glass aesthetic</string>
+    <string name="cd_add_habit">Add new habit</string>
+    <string name="cd_habit_options">Habit options</string>
+    <string name="cd_drag_reorder">Drag to reorder habit</string>
+    <string name="cd_close_modal">Close modal</string>
+
+    <!-- Daily Progress -->
+    <string name="daily_progress_title">Daily Momentum</string>
+    <string name="daily_progress_all_done">Perfect day · Streak locked in</string>
+    <string name="daily_progress_start_one">Start with 1 small win today</string>
+    <string name="daily_progress_one_left">Just 1 left to complete today</string>
+    <string name="daily_progress_in_flow">%1$d of %2$d done · Keep the flow</string>
+    <string name="daily_progress_summary">%1$d of %2$d completed</string>
+    <string name="daily_progress_empty">Add your first habit to begin</string>
+    <string name="jump_to_today">Back to Today</string>
+    <string name="viewing_past_day">Viewing %1$s</string>
+    <string name="hero_streak_pill">%1$dd streak</string>
+
+    <!-- Charts & Streaks -->
+    <string name="section_consistency">Consistency &amp; Streaks</string>
+    <string name="chart_mode_trend">Trend</string>
+    <string name="chart_mode_weekly">Weekly</string>
+    <string name="chart_mode_monthly">Monthly</string>
+    <string name="stat_current_streak">Current Streak</string>
+    <string name="stat_best_streak">Best Streak</string>
+    <string name="stat_avg_rate">Avg Rate</string>
+    <string name="days_unit">%1$d d</string>
+
+    <!-- Habit List -->
+    <string name="section_habits">Today\'s Rituals</string>
+    <string name="section_habits_hint">Swipe left to edit or delete • Hold handle to reorder</string>
+    <string name="empty_habits_title">A clear glass slate</string>
+    <string name="empty_habits_subtitle">Tap the + button to craft a habit and start glowing.</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_move_up">Move Up</string>
+    <string name="action_move_down">Move Down</string>
+    <string name="action_undo">Undo</string>
+    <string name="habit_deleted_message">Removed \"%1$s\"</string>
+    <string name="streak_badge">%1$dd streak</string>
+
+    <!-- Habit Modal -->
+    <string name="modal_create_title">New Habit</string>
+    <string name="modal_edit_title">Edit Habit</string>
+    <string name="label_habit_name">Habit Name</string>
+    <string name="placeholder_habit_name">e.g. Morning Meditation</string>
+    <string name="error_habit_name_empty">Please enter a habit name</string>
+    <string name="label_icon_picker">Choose Icon</string>
+    <string name="label_category">Category</string>
+    <string name="label_accent_color">Accent Glow</string>
+    <string name="label_frequency">Frequency</string>
+    <string name="label_custom_days">Select Days</string>
+    <string name="button_create_habit">Create Habit</string>
+    <string name="button_save_changes">Save Changes</string>
+
+    <!-- Frequency Options -->
+    <string name="freq_daily">Daily</string>
+    <string name="freq_weekdays">Weekdays</string>
+    <string name="freq_weekends">Weekends</string>
+    <string name="freq_custom">Custom</string>
+
+    <!-- Insights Screen -->
+    <string name="insights_title">Progress Insights</string>
+    <string name="insights_subtitle">Your rhythm across days and habits</string>
+    <string name="section_28day_mosaic">28-Day Rhythm Mosaic</string>
+    <string name="mosaic_legend_less">Less</string>
+    <string name="mosaic_legend_more">Full</string>
+    <string name="section_habit_breakdown">Habit Consistency (14 Days)</string>
+    <string name="section_category_balance">Category Balance</string>
+    <string name="total_checkins">Total Check-ins</string>
+    <string name="perfect_days">Perfect Days</string>
+</resources>
